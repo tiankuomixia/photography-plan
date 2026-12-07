@@ -1,1 +1,64 @@
-IyBQaG90b2dyYXBoeSBQbGFuCgpNeSBwZXJzb25hbCBwaG90b2dyYXBoeSBwbGFuOiBzaG9vdCByZWd1bGFybHksIGxlYXJuIGxpZ2h0LCBhbmQga2VlcCBnZXR0aW5nIGJldHRlciBvbmUgZnJhbWUgYXQgYSB0aW1lLgoKIyMgR29hbHMKCi0gU2hvb3QgYXQgbGVhc3QgdGhyZWUgdGltZXMgYSB3ZWVrLCBldmVuIGlmIGl0IGlzIG9ubHkgYSBzaG9ydCB3YWxrIHdpdGggdGhlIGNhbWVyYS4KLSBMZWFybiB0byBzZWUgYW5kIHNoYXBlIGxpZ2h0IGJlZm9yZSBwcmVzc2luZyB0aGUgc2h1dHRlci4KLSBCdWlsZCBhIHNtYWxsIHBvcnRmb2xpbyBJIGFtIHByb3VkIHRvIHNob3cuCi0gS2VlcCBhIHNpbXBsZSByZWNvcmQgb2Ygd2hhdCB3b3JrZWQgYW5kIHdoYXQgZGlkIG5vdC4KCiMjIFdlZWtseSBTY2hlZHVsZQoKfCBEYXkgfCBGb2N1cyB8CnwgLS0tIHwgLS0tIHwKfCBNb25kYXkgfCBQb3J0cmFpdCBwcmFjdGljZSwgbmF0dXJhbCBsaWdodCB8CnwgVHVlc2RheSB8IFJlc3QsIHJldmlldyBsYXN0IHdlZWsncyBzaG90cyB8CnwgV2VkbmVzZGF5IHwgU3R1ZGlvIGxpZ2h0aW5nLCBvbmUtbGlnaHQgc2V0dXBzIHwKfCBUaHVyc2RheSB8IFN0cmVldCBwaG90b2dyYXBoeSwgY2FuZGlkIGZyYW1lcyB8CnwgRnJpZGF5IHwgU3RpbGwgbGlmZSBhbmQgcHJvZHVjdCBzaG90cyB8CnwgU2F0dXJkYXkgfCBPdXRkb29yIHNob290LCBnb2xkZW4gaG91ciB8CnwgU3VuZGF5IHwgUmVzdCwgZWRpdGluZyBhbmQgYmFja3VwIHwKCiMjIExpZ2h0aW5nCgotIFN0YXJ0IHdpdGggb25lIGxpZ2h0IGFuZCBsZWFybiBpdCB3ZWxsIGJlZm9yZSBhZGRpbmcgYSBzZWNvbmQuCi0gU29mdCBsaWdodCBmb3IgcG9ydHJhaXRzLCBoYXJkIGxpZ2h0IGZvciBkcmFtYSBhbmQgdGV4dHVyZS4KLSBXYXRjaCB0aGUgc2hhZG93czogdGhleSBzaGFwZSB0aGUgcGhvdG8gYXMgbXVjaCBhcyB0aGUgbGlnaHQgZG9lcy4KLSBQcmFjdGljZSB0aGUgY2xhc3NpYyBzZXR1cHM6IFJlbWJyYW5kdCwgbG9vcCwgYnV0dGVyZmx5LCBhbmQgc3BsaXQgbGlnaHRpbmcuCgojIyBDb21wb3NpdGlvbgoKLSBLZWVwIGl0IHNpbXBsZTogb25lIHN1YmplY3QsIGNsZWFuIGJhY2tncm91bmQuCi0gVXNlIGxlYWRpbmcgbGluZXMsIGZyYW1pbmcsIGFuZCBuZWdhdGl2ZSBzcGFjZS4KLSBTaG9vdCBmcm9tIGRpZmZlcmVudCBhbmdsZXMgYW5kIGhlaWdodHMgYmVmb3JlIHNldHRsaW5nLgotIExlYXZlIHJvb20gdG8gY3JvcCwgYnV0IHRyeSB0byBnZXQgaXQgcmlnaHQgaW4gY2FtZXJhLgoKIyMgRWRpdGluZwoKLSBDdWxsIGZpcnN0LCBlZGl0IG9ubHkgdGhlIGtlZXBlcnMuCi0gS2VlcCBlZGl0cyBuYXR1cmFsOiBleHBvc3VyZSwgd2hpdGUgYmFsYW5jZSwgY29udHJhc3QsIGFuZCBhIGxpZ2h0IGNyb3AuCi0gU2F2ZSB0aGUgb3JpZ2luYWxzIGFuZCBleHBvcnQgc21hbGwgY29waWVzIGZvciBzaGFyaW5nLgotIEJhY2sgdXAgZXZlcnkgc2hvb3QgaW4gdHdvIHBsYWNlcy4KCiMjIEdlYXIKCi0gQ2FtZXJhIGFuZCBvbmUgb3IgdHdvIGxlbnNlcyB5b3Uga25vdyB3ZWxsLgotIEEgdHJpcG9kIGZvciBzbG93IGxpZ2h0IGFuZCBzdGlsbCBsaWZlLgotIE9uZSBzdHVkaW8gbGlnaHQsIGEgc29mdGJveCwgYW5kIGEgcmVmbGVjdG9yLgotIEV4dHJhIGJhdHRlcmllcyBhbmQgbWVtb3J5IGNhcmRzLCBhbHdheXMgY2hhcmdlZCBhbmQgZW1wdHkuCgojIyBUcmFja2luZyBQcm9ncmVzcwoKLSBSZXZpZXcgZXZlcnkgc2hvb3Qgd2l0aGluIHR3byBkYXlzLgotIFBpY2sgb25lIGZhdm91cml0ZSBhbmQgb25lIGxlc3NvbiBmcm9tIGVhY2ggc2Vzc2lvbi4KLSBDb21wYXJlIHRoaXMgbW9udGgncyBiZXN0IHNob3RzIHdpdGggbGFzdCBtb250aCdzLgotIFdoZW4gcHJvZ3Jlc3Mgc3RhbGxzLCBjaGFuZ2Ugb25lIHRoaW5nOiB0aGUgbGlnaHQsIHRoZSBsZW5zLCBvciB0aGUgbG9jYXRpb24uCgojIyBSdWxlcwoKLSBTaG9vdCBjb25zaXN0ZW50bHksIGV2ZW4gd2hlbiBtb3RpdmF0aW9uIGlzIGxvdy4KLSBMZWFybiBvbmUgbmV3IHRlY2huaXF1ZSBlYWNoIHdlZWsuCi0gRGVsZXRlIG5vdGhpbmcgaW4gdGhlIGZpZWxkOyBkZWNpZGUgYXQgaG9tZS4KLSBFbmpveSB0aGUgcHJvY2Vzcywgbm90IGp1c3QgdGhlIHJlc3VsdC4K
+# Photography Plan
+
+My personal photography plan: shoot regularly, learn light, and keep getting better one frame at a time.
+
+## Goals
+
+- Shoot at least three times a week, even if it is only a short walk with the camera.
+- Learn to see and shape light before pressing the shutter.
+- Build a small portfolio I am proud to show.
+- Keep a simple record of what worked and what did not.
+
+## Weekly Schedule
+
+| Day | Focus |
+| --- | --- |
+| Monday | Portrait practice, natural light |
+| Tuesday | Rest, review last week's shots |
+| Wednesday | Studio lighting, one-light setups |
+| Thursday | Street photography, candid frames |
+| Friday | Still life and product shots |
+| Saturday | Outdoor shoot, golden hour |
+| Sunday | Rest, editing and backup |
+
+## Lighting
+
+- Start with one light and learn it well before adding a second.
+- Soft light for portraits, hard light for drama and texture.
+- Watch the shadows: they shape the photo as much as the light does.
+- Practice the classic setups: Rembrandt, loop, butterfly, and split lighting.
+
+## Composition
+
+- Keep it simple: one subject, clean background.
+- Use leading lines, framing, and negative space.
+- Shoot from different angles and heights before settling.
+- Leave room to crop, but try to get it right in camera.
+
+## Editing
+
+- Cull first, edit only the keepers.
+- Keep edits natural: exposure, white balance, contrast, and a light crop.
+- Save the originals and export small copies for sharing.
+- Back up every shoot in two places.
+
+## Gear
+
+- Camera and one or two lenses you know well.
+- A tripod for slow light and still life.
+- One studio light, a softbox, and a reflector.
+- Extra batteries and memory cards, always charged and empty.
+
+## Tracking Progress
+
+- Review every shoot within two days.
+- Pick one favourite and one lesson from each session.
+- Compare this month's best shots with last month's.
+- When progress stalls, change one thing: the light, the lens, or the location.
+
+## Rules
+
+- Shoot consistently, even when motivation is low.
+- Learn one new technique each week.
+- Delete nothing in the field; decide at home.
+- Enjoy the process, not just the result.
